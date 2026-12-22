@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Security & Secrets (JANGAN DI-PUSH)
+.env
+*.key
+*.pem
+*.ppk
+id_ed25519*
+*.enc
+*.sql.gz
